@@ -7,8 +7,7 @@ footer_text: "APPN Booking Sheet Metadata"
 section_count: "1" 
 #  page note to before the table:
 note_start: |
-  This is a template generated Microsoft Word form showing the field names that match the metadata names 
-  being used in APPN booking data collection.
+  This is a template generated Microsoft Word form showing the field names that match the metadata names being used in APPN booking data collection.
   
   Please fill in the relevant details below.
 #  page note to display under the table:

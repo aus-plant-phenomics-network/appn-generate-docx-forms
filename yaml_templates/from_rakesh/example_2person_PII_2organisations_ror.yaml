@@ -1,0 +1,445 @@
+Name or TitleformName: APPN_metadata_booking_example
+title: "APPN Service Booking Metadata Example Form"
+header_image: "/opt/logo/APPN_Logo_Transparent_medium.png"
+header_text: ""
+footer_text: "APPN Booking Sheet Metadata"
+# Remove a certain number of rows from the table - N.B. leave as 1 .
+section_count: "1" 
+#  page note to before the table:
+note_start: |
+  This is a template generated Microsoft Word form showing the field names that match the metadata names being used in APPN booking data collection.
+  Sections indicated with an '§' are required. Fields indicated with a '*' are required fields, only if the section is being provided.
+
+  Note for the field under People refering to personally identifiable information (PII). If the selection states *No* then only affiliation should be entered.
+  
+  Please fill in the relevant details below.
+#  page note to display under the table:
+note: |
+  For further enquiries contact rakesh.david@adelaide.edu.au of the APPN Data Team
+  
+rows:
+  
+  - type: section
+    text: "1. Investigation"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:Investigation#schema:identifier
+    control: text
+    label: "Identifier (e.g. RAID or DOI)"
+
+  - type: field
+    name: appn:Investigation#schema:name
+    control: text
+    label: "Name or Title"
+
+  - type: field
+    name: appn:Investigation#schema:description
+    control: richtext
+    label: "Description"
+    
+  - type: section
+    text: "2. Study §"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:Study#schema:identifier
+    control: text
+    label: "Study Id (RAID or DOI)"
+
+  - type: field
+    name: appn:Study#schema:alternateName
+    control: text
+    label: "Alternate identifier (Internal Node Id) *"
+    
+  - type: field
+    name: appn:Study#schema:name
+    control: text
+    label: "Name or Title of Study *" 
+
+  - type: field
+    name: appn:Study#schema:description
+    control: richtext
+    label: "Description *"
+
+  - type: field
+    name: appn:Study#schema:additionalType
+    control: dropdown
+    items: ["Academic", "Industry", "Government", "Academic & Industry", "Academic & Government", "Industry & Government", "Academic, Industry & Government"]
+    label: "Study type *"
+
+  - type: section
+    text: "3. People "
+    background: "#558B2F"
+
+  - type: section
+    text: "Person 1."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: appn:Person#appn:publishPrivateInformation 
+    control: dropdown
+    items: ["No", "Yes"]
+    label: "Authorised publication of personally identifiable information *"
+    
+  - type: field
+    name: appn:Person#schema:givenName
+    control: text
+    label: "Given name *"
+
+  - type: field
+    name: appn:Person#schema:familyName
+    control: text
+    label: "Family name *"
+
+  - type: field
+    name: appn:Person#schema:identifier
+    control: text
+    label: "Id (ORCID)"
+
+  - type: field
+    name: appn:Person#schema:email
+    control: text
+    label: "Email"
+
+  - type: field
+    name: appn:Person#schema:jobTitle
+    control: text
+    label: "Job Title"
+
+  - type: field
+    name: appn:Person#schema:roleName
+    control: text
+    label: "Role *"
+
+  - type: field
+    name: appn:Person#schema:affiliation
+    control: text
+    label: "Affiliation *"  
+    
+  - type: section
+    text: "Person 2."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: appn:Person#appn:publishPrivateInformation 
+    control: dropdown
+    items: ["No", "Yes"]
+    label: "Authorised publication of personally identifiable information *"
+    
+  - type: field
+    name: appn:Person#schema:givenName
+    control: text
+    label: "Given name *"
+
+  - type: field
+    name: appn:Person#schema:familyName
+    control: text
+    label: "Family name *"
+
+  - type: field
+    name: appn:Person#schema:identifier
+    control: text
+    label: "Id (ORCID)"
+
+  - type: field
+    name: appn:Person#schema:email
+    control: text
+    label: "Email"
+
+  - type: field
+    name: appn:Person#schema:jobTitle
+    control: text
+    label: "Job Title"
+
+  - type: field
+    name: appn:Person#schema:roleName
+    control: text
+    label: "Role *"
+
+  - type: field
+    name: appn:Person#schema:affiliation
+    control: text
+    label: "Affiliation *"  
+
+  - type: section
+    text: "4. Organisations §"
+    background: "#558B2F"
+
+  - type: section
+    text: "Organisations 1."
+    background: "#B5CDA2"
+
+  - type: field
+    name: schema:Organisation#schema:legalName
+    control: text
+    label: "Organisation name *" 
+
+
+  - type: field
+    name: schema:Organisation#schema:identifier
+    control: dropdown
+    items: [
+    Adelaide University|https://ror.org/028g18b61
+    Australian Catholic University|https://ror.org/04cxm4j25,
+    Australian National University|https://ror.org/019wvm592,
+    Bond University|https://ror.org/006jxzx88,
+    Central Queensland University|https://ror.org/023q4bk22,
+    Charles Darwin University|https://ror.org/048zcaj52,
+    Charles Sturt University|https://ror.org/00wfvh315,
+    Curtin University|https://ror.org/02n415q13,
+    Deakin University|https://ror.org/02czsnj07,
+    Edith Cowan University|https://ror.org/05jhnwe22,
+    Federation University Australia|https://ror.org/05qbzwv83,
+    Flinders University|https://ror.org/01kpzv902,
+    Griffith University|https://ror.org/02sc3r913,
+    James Cook University|https://ror.org/04gsp2c11,
+    La Trobe University|https://ror.org/01rxfrp27,
+    Macquarie University|https://ror.org/01sf06y89,
+    Monash University|https://ror.org/02bfwt286,
+    Murdoch University|https://ror.org/00r4sry34,
+    Queensland University of Technology|https://ror.org/03pnv4752,
+    RMIT University|https://ror.org/04ttjf776,
+    Southern Cross University|https://ror.org/001xkv632,
+    Swinburne University of Technology|https://ror.org/031rekg67,
+    Torrens University Australia|https://ror.org/0351xae06,
+    University of Canberra|https://ror.org/04s1nv328,
+    University of Melbourne|https://ror.org/01ej9dk98,
+    University of New England (Armidale)|https://ror.org/04r659a56,
+    University of New South Wales|https://ror.org/03r8z3t63,
+    University of Newcastle (Australia)|https://ror.org/00eae9z71,
+    University of Queensland|https://ror.org/00rqy9422,
+    University of Southern Queensland|https://ror.org/04sjbnx57,
+    University of Sydney|https://ror.org/0384j8v12,
+    University of Tasmania|https://ror.org/01nfmeh72,
+    University of Technology Sydney|https://ror.org/03f0f6041,
+    University of the Sunshine Coast|https://ror.org/016gb9e15,
+    University of Western Australia|https://ror.org/047272k79,
+    University of Wollongong|https://ror.org/00jtmb277,
+    Victoria University|https://ror.org/01rrz9s51,
+    Western Sydney University|https://ror.org/03t52dk35,
+    Department of Agriculture, Fisheries and Forestry (Australia)|https://ror.org/00jks2h96,
+    NSW Department of Primary Industries|https://ror.org/04gzvat73,
+    Commonwealth Scientific and Industrial Research Organisation (CSIRO)|https://ror.org/03qn8fb07,
+    Australian Centre for International Agricultural Research|https://ror.org/04wyg6495,
+    South Australian Research and Development Institute|https://ror.org/042gmmd19
+    ]
+    label: "Organisation Id (ROR www.ror.org)" 
+
+  - type: field
+    name: schema:Organisation#schema:legalAddress
+    control: text
+    label: "Address"
+
+  - type: field
+    name: schema:Organisation#schema:roleName
+    control: dropdown
+    items: ["Lead organisation", "Partner organisation", "Funding organisation"]
+    label: "Role *"
+    
+  - type: section
+    text: "Organisations 2."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: schema:Organisation#schema:legalName
+    control: text
+    label: "Organisation name *" 
+
+  - type: field
+    name: schema:Organisation#schema:identifier
+    control: dropdown
+    items: [
+    Adelaide University|https://ror.org/028g18b61
+    Australian Catholic University|https://ror.org/04cxm4j25,
+    Australian National University|https://ror.org/019wvm592,
+    Bond University|https://ror.org/006jxzx88,
+    Central Queensland University|https://ror.org/023q4bk22,
+    Charles Darwin University|https://ror.org/048zcaj52,
+    Charles Sturt University|https://ror.org/00wfvh315,
+    Curtin University|https://ror.org/02n415q13,
+    Deakin University|https://ror.org/02czsnj07,
+    Edith Cowan University|https://ror.org/05jhnwe22,
+    Federation University Australia|https://ror.org/05qbzwv83,
+    Flinders University|https://ror.org/01kpzv902,
+    Griffith University|https://ror.org/02sc3r913,
+    James Cook University|https://ror.org/04gsp2c11,
+    La Trobe University|https://ror.org/01rxfrp27,
+    Macquarie University|https://ror.org/01sf06y89,
+    Monash University|https://ror.org/02bfwt286,
+    Murdoch University|https://ror.org/00r4sry34,
+    Queensland University of Technology|https://ror.org/03pnv4752,
+    RMIT University|https://ror.org/04ttjf776,
+    Southern Cross University|https://ror.org/001xkv632,
+    Swinburne University of Technology|https://ror.org/031rekg67,
+    Torrens University Australia|https://ror.org/0351xae06,
+    University of Canberra|https://ror.org/04s1nv328,
+    University of Melbourne|https://ror.org/01ej9dk98,
+    University of New England (Armidale)|https://ror.org/04r659a56,
+    University of New South Wales|https://ror.org/03r8z3t63,
+    University of Newcastle (Australia)|https://ror.org/00eae9z71,
+    University of Queensland|https://ror.org/00rqy9422,
+    University of Southern Queensland|https://ror.org/04sjbnx57,
+    University of Sydney|https://ror.org/0384j8v12,
+    University of Tasmania|https://ror.org/01nfmeh72,
+    University of Technology Sydney|https://ror.org/03f0f6041,
+    University of the Sunshine Coast|https://ror.org/016gb9e15,
+    University of Western Australia|https://ror.org/047272k79,
+    University of Wollongong|https://ror.org/00jtmb277,
+    Victoria University|https://ror.org/01rrz9s51,
+    Western Sydney University|https://ror.org/03t52dk35,
+    Department of Agriculture, Fisheries and Forestry (Australia)|https://ror.org/00jks2h96,
+    NSW Department of Primary Industries|https://ror.org/04gzvat73,
+    Commonwealth Scientific and Industrial Research Organisation (CSIRO)|https://ror.org/03qn8fb07,
+    Australian Centre for International Agricultural Research|https://ror.org/04wyg6495,
+    South Australian Research and Development Institute|https://ror.org/042gmmd19
+    ]
+    label: "Organisation Id (ROR www.ror.org)"  
+
+  - type: field
+    name: schema:Organisation#schema:legalAddress
+    control: text
+    label: "Address"
+
+  - type: field
+    name: schema:Organisation#schema:roleName
+    control: dropdown
+    items: ["Lead organisation", "Partner organisation", "Funding organisation"]
+    label: "Role *"
+
+  - type: section
+    text: "5. Grant §"
+    background: "#558B2F"
+
+  - type: field
+    name: schema:Grant#schema:name
+    control: text
+    label: "Grant name"
+
+  - type: field
+    name: schema:Grant#schema:identifier
+    control: text
+    label: "Grant Id"
+
+  - type: field
+    name: schema:Grant#schema:funder
+    control: text
+    label: "Funding body *"
+
+  - type: field
+    name: schema:Grant#schema:fundedItem
+    control: text
+    label: "Funded item (person full name or organisation name)"
+
+  - type: field
+    name: schema:Grant#schema:amount
+    control: text
+    label: "Grant ammount (AUD)"
+
+  - type: section
+    text: "6. Spatial Location"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:SpatialLocation#schema:name
+    control: text
+    label: "Site name"
+ 
+  - type: field
+    name: appn:SpatialLocation#schema:latitude
+    control: text
+    label: "Latitude"
+
+  - type: field
+    name: appn:SpatialLocation#schema:longitude
+    control: text
+    label: "Longitude"
+
+  - type: field
+    name: appn:SpatialLocation#schema:polygon
+    control: text
+    label: "Polygon (as a string)"
+
+  - type: section
+    text: "7. Growth Facility"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:GrowthFacility#schema:name
+    control: text
+    label: "Name (see id.plantphenomics.org.au)"
+
+  - type: field
+    name: appn:GrowthFacility#appn:hasGrowthFacilityType
+    control: dropdown
+    items: [glasshouse,pot,reach-in growth chamber,rhizolysimiter,walk-in growth room,whole tree chamber]
+    label: "Growth Facility Type (listed from APPN Central vocabularly)"
+
+  - type: section
+    text: "8. Sensor"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:Sensor#schema:name
+    control: text
+    label: "Sensor name (listed from APPN Node vocabularly)"
+
+  - type: field
+    name: appn:Sensor#appn:hasSensorType
+    control: text
+    label: "Sensor type (listed from APPN Node vocabularly)"
+
+  - type: section
+    text: "9. Biological Material §"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:BiologicalMaterial#schema:name
+    control: text
+    label: "Name (common name) *"
+
+  - type: field
+    name: appn:BiologicalMaterial#schema:identifier
+    control: text
+    label: "Id (from https://id.plantphenomics.org.au/) "
+
+  - type: field
+    name: appn:BiologicalMaterial#appn:scientificName
+    control: text
+    label: "Scientific name *"
+
+  - type: field
+    name: appn:BiologicalMaterial#appn:cultivarEpithet
+    control: text
+    label: "Variety/cultivar name"
+
+  - type: field
+    name: appn:BiologicalMaterial#appn:hasPreprocessing
+    control: text
+    label: "Biological Material pre-processing (storage notes, seed treatment)"
+
+  - type: field
+    name: appn:BiologicalMaterial#appn:geneticallyModifiedStatus
+    control: dropdown
+    items: ["No", "Yes"]
+    label: "Genetically modified *"
+
+  - type: field
+    name: appn:BiologicalMaterial#appn:quarantineStatus
+    control: dropdown
+    items: ["quarantined", "not quarantined"]
+    label: "Quarantine status *"
+
+  - type: section
+    text: "10. Material Source"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:MaterialSource#appn:hasMaterialSource
+    control: text
+    label: "Material source (e.g. Organisation, seed stock source) "
+
+  - type: field
+    name: appn:MaterialSource#schema:identifier
+    control: text
+    label: "Material identifier(s) (accession or repository number)"

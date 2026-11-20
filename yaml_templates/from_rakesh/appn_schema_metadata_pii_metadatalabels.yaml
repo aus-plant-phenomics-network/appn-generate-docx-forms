@@ -7,14 +7,16 @@ footer_text: "APPN Booking Sheet Metadata"
 section_count: "1" 
 #  page note to before the table:
 note_start: |
-  This is a template generated Microsoft Word form showing the field names that match the metadata names 
-  being used in APPN booking data collection.
+  This is a template generated Microsoft Word form showing the field names that match the metadata names being used in APPN booking data collection.
+  Sections indicated with an '§' are required. Fields indicated with a '*' are required fields, only if the section is being provided.
+
+  Note for the field under People refering to personally identifiable information (PII). If the selection states *No* then only affiliation should be entered.
   
   Please fill in the relevant details below.
 #  page note to display under the table:
 note: |
   For further enquiries contact rakesh.david@adelaide.edu.au of the APPN Data Team
-
+  
 rows:
   
   - type: section
@@ -24,7 +26,7 @@ rows:
   - type: field
     name: appn:Investigation#schema:identifier
     control: text
-    label: "Identifier (e.g. RAID www.raid.org or other)"
+    label: "Identifier (e.g. RAID or DOI)"
 
   - type: field
     name: appn:Investigation#schema:name
@@ -37,48 +39,58 @@ rows:
     label: "Description"
     
   - type: section
-    text: "2. Study"
+    text: "2. Study §"
     background: "#558B2F"
 
   - type: field
     name: appn:Study#schema:identifier
     control: text
-    label: "Study Id (Internal Id, DOI or RAID)"
+    label: "Study Id (RAID or DOI)"
 
   - type: field
     name: appn:Study#schema:alternateName
     control: text
-    label: "Alternate identifier (Internal Id)"
+    label: "Alternate identifier (Internal Node Id) *"
     
   - type: field
     name: appn:Study#schema:name
     control: text
-    label: "Name or Title of study" 
+    label: "Name or Title of Study *" 
 
   - type: field
     name: appn:Study#schema:description
     control: richtext
-    label: "Description"
+    label: "Description *"
 
   - type: field
     name: appn:Study#schema:additionalType
     control: dropdown
-    items: ["Academic", "Industiral", "Academic & Industrial"]
-    label: "Study type "
+    items: ["Academic", "Industry", "Government", "Academic & Industry", "Academic & Government", "Industry & Government", "Academic, Industry & Government"]
+    label: "Study type *"
 
   - type: section
-    text: "3. Person"
+    text: "3. People "
     background: "#558B2F"
 
+  - type: section
+    text: "Person 1."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: appn:Person#appn:publishPrivateInformation 
+    control: dropdown
+    items: ["No", "Yes"]
+    label: "Authorised publication of personally identifiable information *"
+    
   - type: field
     name: appn:Person#schema:givenName
     control: text
-    label: "Given name"
+    label: "Given name *"
 
   - type: field
     name: appn:Person#schema:familyName
     control: text
-    label: "Family name"
+    label: "Family name *"
 
   - type: field
     name: appn:Person#schema:identifier
@@ -98,40 +110,114 @@ rows:
   - type: field
     name: appn:Person#schema:roleName
     control: text
-    label: "Role name"
+    label: "Role *"
 
   - type: field
     name: appn:Person#schema:affiliation
     control: text
-    label: "Affiliation"  
+    label: "Affiliation *"  
+    
+  - type: section
+    text: "Person 2."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: appn:Person#appn:publishPrivateInformation 
+    control: dropdown
+    items: ["No", "Yes"]
+    label: "Authorised publication of personally identifiable information *"
+    
+  - type: field
+    name: appn:Person#schema:givenName
+    control: text
+    label: "Given name *"
+
+  - type: field
+    name: appn:Person#schema:familyName
+    control: text
+    label: "Family name *"
+
+  - type: field
+    name: appn:Person#schema:identifier
+    control: text
+    label: "Id (ORCID)"
+
+  - type: field
+    name: appn:Person#schema:email
+    control: text
+    label: "Email"
+
+  - type: field
+    name: appn:Person#schema:jobTitle
+    control: text
+    label: "Job Title"
+
+  - type: field
+    name: appn:Person#schema:roleName
+    control: text
+    label: "Role *"
+
+  - type: field
+    name: appn:Person#schema:affiliation
+    control: text
+    label: "Affiliation *"  
 
   - type: section
-    text: "4. Organization"
+    text: "4. Organisations §"
     background: "#558B2F"
 
-  - type: field
-    name: schema:Organization#schema:legalName
-    control: text
-    label: "Organisation name" 
+  - type: section
+    text: "Organisations 1."
+    background: "#B5CDA2"
 
   - type: field
-    name: schema:Organization#schema:identifier
+    name: schema:Organisation#schema:legalName
+    control: text
+    label: "Organisation name *" 
+
+  - type: field
+    name: schema:Organisation#schema:identifier
     control: text
     label: "Organisation Id (ROR www.ror.org)" 
 
   - type: field
-    name: schema:Organization#schema:legalAddress
+    name: schema:Organisation#schema:legalAddress
     control: text
     label: "Address"
 
   - type: field
-    name: schema:Organization#schema:roleName
+    name: schema:Organisation#schema:roleName
     control: dropdown
-    items: ["collaborator", "commercial partner", "industry partner"]
-    label: "Role"
+    items: ["Lead organisation", "Partner organisation", "Funding organisation"]
+    label: "Role *"
+    
+  - type: section
+    text: "Organisations 2."
+    background: "#B5CDA2"
+    
+  - type: field
+    name: schema:Organisation#schema:legalName
+    control: text
+    label: "Organisation name *" 
+
+  - type: field
+    name: schema:Organisation#schema:identifier
+    control: text
+    label: "Organisation Id (ROR www.ror.org)" 
+
+  - type: field
+    name: schema:Organisation#schema:legalAddress
+    control: text
+    label: "Address"
+
+  - type: field
+    name: schema:Organisation#schema:roleName
+    control: dropdown
+    items: ["Lead organisation", "Partner organisation", "Funding organisation"]
+    label: "Role *"
 
   - type: section
-    text: "5. Grant"
+    text: "5. Grant §"
     background: "#558B2F"
 
   - type: field
@@ -147,12 +233,12 @@ rows:
   - type: field
     name: schema:Grant#schema:funder
     control: text
-    label: "Funding body"
+    label: "Funding body *"
 
   - type: field
     name: schema:Grant#schema:fundedItem
     control: text
-    label: "Funded item (person full name or study)"
+    label: "Funded item (person full name or organisation name)"
 
   - type: field
     name: schema:Grant#schema:amount
@@ -190,35 +276,36 @@ rows:
   - type: field
     name: appn:GrowthFacility#schema:name
     control: text
-    label: "Name (see www.id.plantphenomics.org.au/)"
+    label: "Name (see id.plantphenomics.org.au)"
 
   - type: field
     name: appn:GrowthFacility#appn:hasGrowthFacilityType
-    control: text
-    label: "GrowthFacility type (see https://vocabs.ardc.edu.au/vocabs/page/widget_explorer)"
+    control: dropdown
+    items: [glasshouse,pot,reach-in growth chamber,rhizolysimiter,walk-in growth room,whole tree chamber]
+    label: "Growth Facility Type (listed from APPN Central vocabularly)"
 
   - type: section
-    text: "8. Sensor - "
+    text: "8. Sensor"
     background: "#558B2F"
 
   - type: field
     name: appn:Sensor#schema:name
     control: text
-    label: "Sensor name (e.g. )"
+    label: "Sensor name (listed from APPN Node vocabularly)"
 
   - type: field
     name: appn:Sensor#appn:hasSensorType
     control: text
-    label: "Sensor type (e.g. )"
+    label: "Sensor type (listed from APPN Node vocabularly)"
 
   - type: section
-    text: "9. Biological Material"
+    text: "9. Biological Material §"
     background: "#558B2F"
 
   - type: field
     name: appn:BiologicalMaterial#schema:name
     control: text
-    label: "Name (common name)"
+    label: "Name (common name) *"
 
   - type: field
     name: appn:BiologicalMaterial#schema:identifier
@@ -228,7 +315,7 @@ rows:
   - type: field
     name: appn:BiologicalMaterial#appn:scientificName
     control: text
-    label: "Scientific name"
+    label: "Scientific name *"
 
   - type: field
     name: appn:BiologicalMaterial#appn:cultivarEpithet
@@ -238,19 +325,19 @@ rows:
   - type: field
     name: appn:BiologicalMaterial#appn:hasPreprocessing
     control: text
-    label: "Storage conditions"
+    label: "Biological Material pre-processing (storage notes, seed treatment)"
 
   - type: field
     name: appn:BiologicalMaterial#appn:geneticallyModifiedStatus
     control: dropdown
     items: ["No", "Yes"]
-    label: "Genetically modified"
+    label: "Genetically modified *"
 
   - type: field
     name: appn:BiologicalMaterial#appn:quarantineStatus
     control: dropdown
     items: ["quarantined", "not quarantined"]
-    label: "Quarantine status"
+    label: "Quarantine status *"
 
   - type: section
     text: "10. Material Source"
@@ -259,7 +346,7 @@ rows:
   - type: field
     name: appn:MaterialSource#appn:hasMaterialSource
     control: text
-    label: "Material source (e.g. Organization, seed stock source) "
+    label: "Material source (e.g. Organisation, seed stock source) "
 
   - type: field
     name: appn:MaterialSource#schema:identifier

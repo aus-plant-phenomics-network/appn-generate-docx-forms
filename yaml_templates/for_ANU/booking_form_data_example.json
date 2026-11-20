@@ -1,0 +1,120 @@
+{
+ "appn:Investigation": {
+     "Investigation.identifier": "",
+     "Investigation.name": "",
+     "Investigation.description": ""
+  },
+  "appn:Study": {
+    "Study.identifier": "",
+    "Study.alternateName": "TPA_GK_0812",  # Node internal id
+    "Study.name": "Reducing barley post-grain filling yield losses",
+    "Study.description": "",
+     # one of: "Academic", "Industry", "Government", "Academic & Industry", "Academic & Government", "Industry & Government"
+    "Study.additionalType": "Industry/Research"   
+  },
+  "appn:Person": [
+    {
+      "Person.givenName": "",
+      "Person.familyName": "",
+      "Person.identifier": "https://orcid.org/a",
+      "Person.email": [
+        "m.t@anu.edu.au"
+      ],
+      "Person.jobTitle": "Researcher",            # "Researcher", "PhD Student", "Director", "Senior  Researcher"
+      "Person.roleName": "Primary Investigator",  # "Chief Investigator", "Collaborator", "Investigator", "Supervisor" etc. 
+      "Person.affiliation": [
+                                { "Organization.identifier": "https://ror.org/019wvm592" },
+                                { "Organization.identifier": "https://ror.org/02zj7b759" }
+                            ]
+    },
+    {
+      "Person.givenName": "",
+      "Person.familyName": "",
+      "Person.identifier": "https://orcid.org/b",
+      "Person.email": [
+        "g.k@anu.edu.au"
+      ],
+      "Person.jobTitle": "PhD Student",
+      "Person.roleName": "Investigator",
+      "Person.affiliation":  [ {"Organization.identifier": "https://ror.org/028g18b61"} ]
+    }
+  ],
+  "schema:Organization": [
+    {
+      "Organization.legalName": "Australian National University",
+      "Organization.identifier": "https://ror.org/019wvm592",
+      "Organization.legalAddress": "",
+      "Organization.roleName": ""           # one of: "Lead organisation", "Partner organisation", "Funding organisation"
+    },
+     {
+      "Organization.legalName": "Australian Plant Phenomics Network",
+      "Organization.identifier": "https://ror.org/02zj7b759",
+      "Organization.legalAddress": "",
+      "Organization.roleName": ""
+    },
+     {
+      "Organization.legalName": "Grains Research and Development Corporation",
+      "Organization.organizationIdentifier": "https://ror.org/02xwr1996",
+      "Organization.legalAddress": "",
+      "Organization.roleName": ""           # one of: "Lead organisation", "Partner organisation", "Funding organisation"
+    }
+  ],
+  "schema:Grant": [
+    {
+      "Grant.name": "Extending grain yield in arid pastures",
+      "Grant.identifier": "ABC1111-002",
+      "Grant.funder": [ { "Organization.identifier": "https://ror.org/02xwr1996" } ],
+      "Grant.amount": 400000.00,
+      "Grant.fundedItem": [{"Person.identifier": "https://orcid.org/a" } ]
+    }
+  ],
+  "appn:SpatialLocation": [
+    {
+      "SpatialLocation.name": "Tarlee",
+      "SpatialLocation.latitude": "-34.2667",
+      "SpatialLocation.longitude": "138.7667",
+      "SpatialLocation.polygon": ""
+    },
+    {
+      "SpatialLocation.name": "Cooke Plains",
+      "SpatialLocation.latitude": "-35.379711",
+      "SpatialLocation.longitude": "139.561676",
+      "SpatialLocation.polygon": ""
+    }
+  ],
+  "appn:GrowthFacility": [
+    {
+      # see:  https://vocabs.ardc.edu.au/viewById/767  (Adelaide Uni vocab)
+      "GrowthFacility.name": "https://id.plantphenomics.org.au/AU/gf_GH01",
+      
+      # see: https://vocabs.ardc.edu.au/viewById/766  (APPN common vocab)
+      "GrowthFacility.hasGrowthFacilityType": "https://id.plantphenomics.org.au/APPN/gft_Glasshouse"   
+    }
+  ],
+  "appn:Sensor": [
+    {
+      "Sensor.name": "https://id.plantphenomics.org.au/AU/sensor_DroughtSpotter_1",
+      "Sensor.hasSensorType": "https://id.plantphenomics.org.au/APPN/st_LoadCell"
+    }
+  ],
+  "appn:BiologicalMaterial": [
+    {
+      "BiologicalMaterial.name": "Barley",
+      "BiologicalMaterial.identifier": "taxon:4513",
+      "BiologicalMaterial.scientificName": "Hordeum vulgare",
+      "BiologicalMaterial.cultivarEpithet": [ ],
+      "BiologicalMaterial.hasPreprocessing": "",
+      "BiologicalMaterial.geneticallyModifiedStatus": "Not GMO",
+      "BiologicalMaterial.quarantineStatus": "not quarantined",
+      "BiologicalMaterial.MaterialSource": [
+          { "MaterialSource.identifier": "https://example.com/null" }
+      ]
+    }
+  ],
+  "appn:MaterialSource": [
+    {
+      "MaterialSource.hasMaterialSource":  "null",
+      "MaterialSource.identifier": "https://example.com/null"
+    }
+  ]
+}
