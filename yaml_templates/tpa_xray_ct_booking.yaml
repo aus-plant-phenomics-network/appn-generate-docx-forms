@@ -155,7 +155,7 @@ rows:
     name: contactPerson1_institutionROR
     control: dropdown
     items: [
-    Adelaide University|https://ror.org/028g18b61
+    Adelaide University|https://ror.org/028g18b61,
     Australian Catholic University|https://ror.org/04cxm4j25,
     Australian National University|https://ror.org/019wvm592,
     Bond University|https://ror.org/006jxzx88,

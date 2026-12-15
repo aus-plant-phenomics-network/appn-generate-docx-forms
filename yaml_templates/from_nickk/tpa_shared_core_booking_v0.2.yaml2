@@ -1,0 +1,427 @@
+formName: TPA_shared_core_booking_sheet
+title: "TPA Booking Sheet - Shared Core (Sections 1 to 6)"
+header_image: "/opt/logo/APPN_logo_120x120.png"
+header_text: "APPN Resource Booking - (Demo)"
+footer_text: "TPA Booking Sheet - Shared Core - Draft v0.2"
+# Remove a certain number of rows from the table - N.B. leave as 1 .
+section_count: "1"
+#  page note to display above the table:
+note_start: |
+  Please fill in the relevant details below. Fields marked * are required.
+  Names, email addresses, ORCID IDs and phone numbers are personal information. They are used to manage your booking and, if you agree in Section 1, to name you as a creator on datasets published from this study.
+#  page note to display under the table:
+note: |
+  Facility contact details and the return email address will be added for each facility sheet.
+
+rows:
+
+  # ---------------------------------------------------------------
+  # 1. CUSTOMER DETAILS
+  # ---------------------------------------------------------------
+  - type: section
+    text: "1. Customer Details"
+    background: "#558B2F"
+
+  - type: section
+    text: "A. Lab Leader / Supervisor (Primary Investigator)"
+    background: "#90A4AE"
+
+  - type: field
+    name: contactPerson1_title
+    control: dropdown
+    items: ["empty", "Dr", "Prof", "A/Prof", "Mr", "Ms", "Mrs", "Mx", "Other"]
+    label: "Title"
+
+  - type: field
+    name: contactPerson1_firstname
+    control: text
+    label: "Given name *"
+
+  - type: field
+    name: contactPerson1_lastname
+    control: text
+    label: "Family name *"
+
+  - type: field
+    name: contactPerson1_jobTitle
+    control: text
+    label: "Job title (e.g. Professor, Senior Lecturer)"
+
+  - type: field
+    name: contactPerson1_email
+    control: text
+    label: "Email *"
+
+  - type: field
+    name: contactPerson1_orcid
+    control: text
+    label: "ORCID (https://orcid.org/...)"
+
+  - type: field
+    name: contactPerson1_phone
+    control: text
+    label: "Phone"
+
+  - type: field
+    name: contactPerson1_mobile
+    control: text
+    label: "Mobile phone"
+
+  - type: field
+    name: contactPerson1_fax
+    control: text
+    label: "Fax"
+
+  - type: field
+    name: contactPerson1_institution
+    control: dropdown
+    items: [
+      "empty",
+      "Adelaide University (https://ror.org/028g18b61)",
+      "Australian Catholic University (https://ror.org/04cxm4j25)",
+      "Australian National University (https://ror.org/019wvm592)",
+      "Bond University (https://ror.org/006jxzx88)",
+      "Central Queensland University (https://ror.org/023q4bk22)",
+      "Charles Darwin University (https://ror.org/048zcaj52)",
+      "Charles Sturt University (https://ror.org/00wfvh315)",
+      "Curtin University (https://ror.org/02n415q13)",
+      "Deakin University (https://ror.org/02czsnj07)",
+      "Edith Cowan University (https://ror.org/05jhnwe22)",
+      "Federation University Australia (https://ror.org/05qbzwv83)",
+      "Flinders University (https://ror.org/01kpzv902)",
+      "Griffith University (https://ror.org/02sc3r913)",
+      "James Cook University (https://ror.org/04gsp2c11)",
+      "La Trobe University (https://ror.org/01rxfrp27)",
+      "Macquarie University (https://ror.org/01sf06y89)",
+      "Monash University (https://ror.org/02bfwt286)",
+      "Murdoch University (https://ror.org/00r4sry34)",
+      "Queensland University of Technology (https://ror.org/03pnv4752)",
+      "RMIT University (https://ror.org/04ttjf776)",
+      "Southern Cross University (https://ror.org/001xkv632)",
+      "Swinburne University of Technology (https://ror.org/031rekg67)",
+      "Torrens University Australia (https://ror.org/0351xae06)",
+      "University of Canberra (https://ror.org/04s1nv328)",
+      "University of Melbourne (https://ror.org/01ej9dk98)",
+      "University of New England (https://ror.org/04r659a56)",
+      "University of New South Wales (https://ror.org/03r8z3t63)",
+      "University of Newcastle (https://ror.org/00eae9z71)",
+      "University of Queensland (https://ror.org/00rqy9422)",
+      "University of Southern Queensland (https://ror.org/04sjbnx57)",
+      "University of Sydney (https://ror.org/0384j8v12)",
+      "University of Tasmania (https://ror.org/01nfmeh72)",
+      "University of Technology Sydney (https://ror.org/03f0f6041)",
+      "University of the Sunshine Coast (https://ror.org/016gb9e15)",
+      "University of Western Australia (https://ror.org/047272k79)",
+      "University of Wollongong (https://ror.org/00jtmb277)",
+      "Victoria University (https://ror.org/01rrz9s51)",
+      "Western Sydney University (https://ror.org/03t52dk35)",
+      "Department of Agriculture, Fisheries and Forestry (https://ror.org/00jks2h96)",
+      "NSW Department of Primary Industries (https://ror.org/04gzvat73)",
+      "CSIRO (https://ror.org/03qn8fb07)",
+      "Australian Centre for International Agricultural Research (https://ror.org/04wyg6495)",
+      "South Australian Research and Development Institute (https://ror.org/042gmmd19)",
+      "Other (enter below)"
+    ]
+    label: "Organisation *"
+
+  - type: field
+    name: contactPerson1_institutionother
+    control: text
+    label: "Organisation (if Other, please include ror.org ID if known)"
+
+  - type: field
+    name: contactPerson1_department
+    control: text
+    label: "Department"
+
+  - type: field
+    name: contactPerson1_ABN
+    control: text
+    label: "Organisation A.B.N."
+
+  - type: field
+    name: contactPerson1_physicaladdress
+    control: richtext
+    label: |
+      Organisation address
+      (No. Street / Suburb / State / Postcode / Country)
+
+  - type: field
+    name: contactPerson1_postaladdress
+    control: richtext
+    label: |
+      Organisation postal address
+      (PO Box / Suburb / State / Postcode / Country)
+
+  - type: field
+    name: contactPerson1_datasetConsent
+    control: dropdown
+    items: ["empty", "Yes", "No"]
+    label: "I agree to be named as a creator or author on datasets published from this study *"
+
+  - type: section
+    text: "B. Alternative Contact Person"
+    background: "#90A4AE"
+
+  - type: field
+    name: contactPerson2_firstname
+    control: text
+    label: "Given name"
+
+  - type: field
+    name: contactPerson2_lastname
+    control: text
+    label: "Family name"
+
+  - type: field
+    name: contactPerson2_role
+    control: dropdown
+    items: ["empty", "Research Student", "Research Staff", "Collaborator", "Other"]
+    label: "Role in this project"
+
+  - type: field
+    name: contactPerson2_email
+    control: text
+    label: "Email"
+
+  - type: field
+    name: contactPerson2_orcid
+    control: text
+    label: "ORCID (https://orcid.org/...)"
+
+  - type: field
+    name: contactPerson2_phone
+    control: text
+    label: "Phone"
+
+  - type: field
+    name: contactPerson2_mobile
+    control: text
+    label: "Mobile phone"
+
+  - type: field
+    name: contactPerson2_fax
+    control: text
+    label: "Fax"
+
+  - type: field
+    name: contactPerson2_institution
+    control: text
+    label: "Organisation (or 'as above')"
+
+  - type: field
+    name: contactPerson2_instStreetAddress
+    control: text
+    label: "Organisation address (or 'as above')"
+
+  - type: field
+    name: contactPerson2_datasetConsent
+    control: dropdown
+    items: ["empty", "Yes", "No"]
+    label: "I agree to be named as a creator or author on datasets published from this study"
+
+  # ---------------------------------------------------------------
+  # 2. SOURCE OF FUNDING
+  # ---------------------------------------------------------------
+  - type: section
+    text: "2. Source of Funding"
+    background: "#558B2F"
+
+  - type: field
+    name: funding_Source
+    control: text
+    label: "Funding body (e.g. GRDC, ARC) *"
+
+  - type: field
+    name: funding_GrantName
+    control: text
+    label: "Grant name"
+
+  - type: field
+    name: funding_GrantDescription
+    control: richtext
+    label: "Description of grant"
+
+  - type: field
+    name: funding_GrantID
+    control: text
+    label: "Grant identifier / code"
+
+  - type: field
+    name: funding_GrantAmount
+    control: text
+    label: "Grant amount (AUD)"
+
+  - type: field
+    name: funding_SectorType
+    control: dropdown
+    items: [
+      "empty",
+      "Academic",
+      "Industry",
+      "Government",
+      "Academic and Industry",
+      "Industry and Government",
+      "Academic and Government",
+      "Academic, Industry and Government"
+    ]
+    label: "Sector type *"
+
+  - type: field
+    name: funding_Research_pc
+    control: text
+    label: "Funding split: Research (%) *"
+
+  - type: field
+    name: funding_Commercial_pc
+    control: text
+    label: "Funding split: Commercial (%) *"
+
+  - type: field
+    name: funding_Collaborators
+    control: richtext
+    label: "Collaborators on this project (people and partner organisations)"
+
+  - type: section
+    text: "Adelaide University customers only"
+    background: "#90A4AE"
+
+  - type: field
+    name: aucustomers_ProjectCode
+    control: text
+    label: "Project Code"
+
+  - type: field
+    name: aucustomers_BusUnit
+    control: text
+    label: "Business Unit (ADELU)"
+
+  - type: field
+    name: aucustomers_Account
+    control: text
+    label: "Account (3216)"
+
+  - type: field
+    name: aucustomers_Fund
+    control: text
+    label: "Fund"
+
+  - type: field
+    name: aucustomers_DeptID
+    control: text
+    label: "Department ID"
+
+  - type: field
+    name: aucustomers_Campus
+    control: dropdown
+    items: [
+      "empty",
+      "Adelaide City Campus (North Terrace)",
+      "Magill Campus",
+      "Mawson Lakes Campus",
+      "Waite Campus",
+      "Roseworthy Campus",
+      "Mount Gambier Campus",
+      "Whyalla Campus"
+    ]
+    label: "Campus"
+
+  # ---------------------------------------------------------------
+  # 3. PROJECT DESCRIPTION
+  # ---------------------------------------------------------------
+  - type: section
+    text: "3. Project Description"
+    background: "#558B2F"
+
+  - type: field
+    name: appn:Study
+    control: text
+    label: "Study title *"
+
+  - type: field
+    name: studyDescription
+    control: richtext
+    label: "Brief description of experiment (experimental objective and need) *"
+
+  - type: field
+    name: studyRAID
+    control: text
+    label: "Study RAiD, if you have one (see www.raid.org)"
+
+  - type: field
+    name: appn:ResearchActivity:code
+    control: text
+    label: "Study code (TPA office use)"
+
+  # ---------------------------------------------------------------
+  # 4. BOOKING DATES
+  # ---------------------------------------------------------------
+  - type: section
+    text: "4. Booking Dates"
+    background: "#558B2F"
+
+  - type: field
+    name: booking_StartDate
+    control: date
+    label: "Start date *"
+
+  - type: field
+    name: booking_EndDate
+    control: date
+    label: "End date *"
+
+  # ---------------------------------------------------------------
+  # 5. PEOPLE REQUIRING ACCESS
+  # ---------------------------------------------------------------
+  - type: section
+    text: "5. People Requiring Access"
+    background: "#558B2F"
+
+  - type: section
+    text: "Please name each person who will need access to the facility or will use the equipment. Each person must attend a walk-through induction before starting."
+    background: "#90A4AE"
+
+  - type: field
+    name: facilityAccess_person1Surname
+    control: text
+    label: "Family name"
+
+  - type: field
+    name: facilityAccess_person1Firstname
+    control: text
+    label: "Given name"
+
+  - type: field
+    name: facilityAccess_person1Email
+    control: text
+    label: "Email"
+
+  - type: field
+    name: facilityAccess_person1Phone
+    control: text
+    label: "Phone"
+
+  - type: field
+    name: facilityAccess_person1Keys
+    control: dropdown
+    items: ["empty", "Yes", "No"]
+    label: "Keys required"
+
+  - type: field
+    name: facilityAccess_additionalPeople
+    control: richtext
+    label: |
+      Additional people
+      (for each person: name, email, phone, keys required Yes/No)
+
+  # ---------------------------------------------------------------
+  # 6. OTHER REQUIREMENTS
+  # ---------------------------------------------------------------
+  - type: section
+    text: "6. Other Requirements"
+    background: "#558B2F"
+
+  - type: field
+    name: otherRequirements
+    control: richtext
+    label: "Other requirements / additional information"

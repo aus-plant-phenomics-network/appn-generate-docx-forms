@@ -77,10 +77,10 @@ rows:
     background: "#B5CDA2"
     
   - type: field
-    name: appn:Person#appn:publishPrivateInformation 
+    name: appn:Person#appn:restrictedPII  
     control: dropdown
     items: ["No", "Yes"]
-    label: "Authorised publication of personally identifiable information *"
+    label: "Restricted publication of personally identifiable information *"
     
   - type: field
     name: appn:Person#schema:givenName
@@ -122,10 +122,10 @@ rows:
     background: "#B5CDA2"
     
   - type: field
-    name: appn:Person#appn:publishPrivateInformation 
+    name: appn:Person#appn:restrictedPII  
     control: dropdown
     items: ["No", "Yes"]
-    label: "Authorised publication of personally identifiable information *"
+    label: "Restricted publication of personally identifiable information *"
     
   - type: field
     name: appn:Person#schema:givenName

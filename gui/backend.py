@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 import unicodedata
 from pathlib import Path
+import platform
 
 import marimo
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
@@ -57,14 +58,23 @@ async def yaml_to_docx(
     docx_path = work_dir / f"{stem}.docx"
     yaml_path.write_bytes(yaml_bytes)
 
-    cmd = [
-        "docker", "run", "--rm",
-        "-u", f"{os.getuid()}:{os.getgid()}",
-        "-v", f"{work_dir}:/work",
-        DOCKER_IMAGE,
-        "--spec", f"/work/{stem}.yaml",
-        "--out", f"/work/{stem}.docx",
-    ]
+    if platform.system() == "Windows":
+        cmd = [
+            "docker", "run", "--rm",
+            "-v", f"{work_dir}:/work",
+            DOCKER_IMAGE,
+            "--spec", f"/work/{stem}.yaml",
+            "--out", f"/work/{stem}.docx",
+        ]
+    else:
+        cmd = [
+            "docker", "run", "--rm",
+            "-u", f"{os.getuid()}:{os.getgid()}",
+            "-v", f"{work_dir}:/work",
+            DOCKER_IMAGE,
+            "--spec", f"/work/{stem}.yaml",
+            "--out", f"/work/{stem}.docx",
+        ]
 
     try:
         result = subprocess.run(
